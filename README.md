@@ -1,4 +1,4 @@
-### hey 👋
+### hey 🫩
 
 - learning python & CS fundamentals
 - running cachyos  & vscodium
