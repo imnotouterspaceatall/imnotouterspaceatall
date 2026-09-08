@@ -4,3 +4,4 @@
 - running cachyos  & vscodium
 - building stuff step-by-step
 - bored
+  loool i have no progress whatsoever
